@@ -1,0 +1,9 @@
+<?php 
+session_start();
+session_destroy();
+setcookie(md5('id_unique'),$id_unique,time()-(60*60*60*19),"/");
+setcookie(md5('nom'),$nom,time()-(60*60*60*19),"/");
+setcookie(md5('prenom'),$prenom,time()-(60*60*60*19),"/");
+setcookie(md5('numero'),$numero,time()-(60*60*60*19),"/");
+header('location:../auth/index');
+exit;
